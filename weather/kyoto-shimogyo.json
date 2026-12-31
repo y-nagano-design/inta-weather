@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-30",
-  "fetched_at": "2026-12-30T02:51:07.249Z",
+  "date": "2026-12-31",
+  "fetched_at": "2026-12-31T02:51:26.798Z",
   "source": "open-meteo",
   "location": "Kyoto Shimogyo-ku",
-  "weather_text": "晴れ時々曇り",
-  "slack_emoji": ":partly_sunny:",
-  "max_c": 9,
-  "min_c": 2,
-  "wmo_code": 2
+  "weather_text": "雨",
+  "slack_emoji": ":rain_cloud:",
+  "max_c": 7,
+  "min_c": 4,
+  "wmo_code": 63
 }
